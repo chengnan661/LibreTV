@@ -196,6 +196,17 @@ function LoginModal({
           <>
             <h2 className="text-lg font-semibold text-content mb-1">访问验证</h2>
             <p className="text-sm text-muted mb-4">请输入密码继续访问</p>
+			<p className="text-sm text-muted leading-relaxed mb-4">
+            没有授权码的可以前往楠霖发卡系统获取，链接为：
+  <a
+    href="https://fk.nlin.de5.net/product/libretv-mi-ma-he-zi-yuan-yuan-wen-jian"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-accent hover:underline break-all"
+  >
+    https://fk.nlin.de5.net/product/libretv-mi-ma-he-zi-yuan-yuan-wen-jian
+  </a>
+</p>
             <form
               onSubmit={(e) => {
                 e.preventDefault();
