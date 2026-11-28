@@ -1,6 +1,8 @@
 node_modules/
 .next/
 out/
+.open-next/
+.wrangler/
 .env
 .env*.local
 *.tsbuildinfo
@@ -11,4 +13,5 @@ vitest-results.json
 .mimosa/
 .zcode/
 .codebuddy/
+.dsh-progress/
 generated-images/
