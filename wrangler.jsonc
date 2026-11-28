@@ -1,7 +1,13 @@
 {
-  // ...
+  // 你的环境变量配置
   "vars": {
     "PASSWORD": "0987654321"
   },
-  // ...
+  
+  // Worker 项目基本配置
+  "name": "address-main",
+  "compatibility_date": "2026-11-27",
+  "assets": {
+    "directory": "./"
+  }
 }
