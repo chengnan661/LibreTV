@@ -1,13 +1,16 @@
 {
-  // 你的环境变量配置
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "libretv",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2024-12-30",
+  "compatibility_flags": ["nodejs_compat"],
+  
   "vars": {
     "PASSWORD": "0987654321"
   },
   
-  // Worker 项目基本配置
-  "name": "address-main",
-  "compatibility_date": "2026-11-27",
   "assets": {
-    "directory": "./"
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
   }
 }
